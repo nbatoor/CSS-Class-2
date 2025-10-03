@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2
+        {
+            color: rgb(235, 133, 8);
+            text-decoration:underline solid 2px;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color: rgb(52, 55, 119); background-color: rgba(187, 232, 6, 0.662);">Food</h1>
+    <h2>Pizza</h2>
+    <h3>Pasta</h3>
+   <p id="m">Banana</p>
+<p id="a">strawberries</p>
+<p class="demo">Computer</p>
+<p class="demo">Water</p>
+ 
+</body>
+</html>
